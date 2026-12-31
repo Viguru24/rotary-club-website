@@ -117,7 +117,6 @@ const AdminLayoutContent = () => {
             label: 'Events',
             access: 'all',
             subItems: [
-                { path: '/admin/events/bunny-run', label: '🐰 Bunny Fun Run' },
                 { path: '/admin/events/santa-tour', label: '🎅 Santa Tour' },
                 { path: '/santa-tracker', label: '🛷 Santa Tracker (Live)', external: true },
                 { path: '/admin/events/knights-garden', label: '🎄 Knights Garden' },

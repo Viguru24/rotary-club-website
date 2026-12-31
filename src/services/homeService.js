@@ -11,14 +11,6 @@ const INITIAL_CONFIG = {
     ],
     featuredEventPages: [
         {
-            id: 'bunny-run',
-            title: 'Bunny Fun Run',
-            icon: '🐰',
-            path: '/events/bunny-run',
-            description: 'Annual charity fun run for all ages',
-            enabled: true
-        },
-        {
             id: 'santa-tour',
             title: 'Santa Tour',
             icon: '🎅',

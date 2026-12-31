@@ -1,6 +1,6 @@
 # Rotary Club Website
 
-Combined website for the Rotary Club of Caterham, featuring the main club website and the Easter Bunny Fun Run event management system.
+Website for the Rotary Club of Caterham.
 
 ## Features
 
@@ -12,12 +12,6 @@ Combined website for the Rotary Club of Caterham, featuring the main club websit
 - **Where We Meet**: Location and meeting information
 - **Join Us**: Membership information
 
-### Bunny Fun Run
-- **Public Registration**: Online registration for the Easter Bunny Fun Run & 5k
-- **Event Information**: Course details, prizes, and entry fees
-- **Countdown Timer**: Live countdown to race day
-- **Admin Dashboard**: Registration management and export
-
 ### Admin Panel
 - Blog Management
 - Document Management
@@ -26,7 +20,6 @@ Combined website for the Rotary Club of Caterham, featuring the main club websit
 - Finance Tracking
 - Site Settings
 - Legal Documents
-- **Bunny Run Registrations**
 
 ## Tech Stack
 
@@ -98,10 +91,8 @@ rotary-club-website/
 │   ├── assets/         # Static assets
 │   └── App.jsx         # Main app component
 ├── server/             # Backend server
-│   ├── server.cjs      # Main server file
-│   └── bunny-run/      # Bunny Run backend logic
+│   └── server.cjs      # Main server file
 ├── public/             # Public static files
-│   └── bunny-run/      # Bunny Run assets
 └── package.json
 ```
 
@@ -111,7 +102,6 @@ rotary-club-website/
 - `/` - Home page
 - `/blog` - Blog listing
 - `/calendar` - Events calendar
-- `/bunny-fun-run` - Easter Bunny Fun Run registration
 - `/business-partners` - Business partners
 - `/where-we-meet` - Meeting location
 - `/join-us` - Membership information
@@ -122,7 +112,6 @@ rotary-club-website/
 - `/admin/events` - Event management
 - `/admin/members` - Member management
 - `/admin/finance` - Finance tracking
-- `/admin/bunny-run` - Bunny Run registrations
 
 ## Deployment
 

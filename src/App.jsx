@@ -12,7 +12,6 @@ import AdminLayout from './layouts/AdminLayout';
 import AdminBlog from './pages/AdminBlog';
 import AdminDocuments from './pages/AdminDocuments';
 import AdminCalendar from './pages/AdminCalendar';
-import AdminEventsBunnyRun from './pages/AdminEventsBunnyRun';
 import AdminEventsSanta from './pages/AdminEventsSanta';
 import AdminEventsKnights from './pages/AdminEventsKnights';
 import AdminEventsBreakfast from './pages/AdminEventsBreakfast';
@@ -28,9 +27,6 @@ import WhereWeMeet from './pages/WhereWeMeet';
 import JoinUs from './pages/JoinUs';
 import SubmitStory from './pages/SubmitStory';
 import LoginPage from './pages/LoginPage';
-import BunnyFunRun from './pages/BunnyFunRun';
-import BunnyRunRegistration from './pages/BunnyRunRegistration';
-import EventBunnyRun from './pages/EventBunnyRun';
 import EventSantaTour from './pages/EventSantaTour';
 import EventKnightsGarden from './pages/EventKnightsGarden';
 import EventBreakfast from './pages/EventBreakfast';
@@ -76,11 +72,8 @@ const App = () => {
                     <Route path="/faq" element={<PlaceholderPage title="FAQ" />} />
                     <Route path="/submit-story" element={<SubmitStory />} />
                     <Route path="/login" element={<LoginPage />} />
-                    <Route path="/bunny-fun-run" element={<BunnyFunRun />} />
-                    <Route path="/bunny-run-register" element={<BunnyRunRegistration />} />
 
                     {/* Event Pages */}
-                    <Route path="/events/bunny-run" element={<EventBunnyRun />} />
                     <Route path="/events/santa-tour" element={<EventSantaTour />} />
                     <Route path="/events/knights-garden" element={<EventKnightsGarden />} />
                     <Route path="/events/breakfast" element={<EventBreakfast />} />
@@ -107,7 +100,6 @@ const App = () => {
             <Route path="blog" element={<AdminBlog />} />
             <Route path="documents" element={<AdminDocuments />} />
             <Route path="calendar" element={<AdminCalendar />} />
-            <Route path="events/bunny-run" element={<AdminEventsBunnyRun />} />
             <Route path="events/santa-tour" element={<AdminEventsSanta />} />
             <Route path="events/knights-garden" element={<AdminEventsKnights />} />
             <Route path="events/breakfast" element={<AdminEventsBreakfast />} />

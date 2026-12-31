@@ -217,26 +217,7 @@ app.delete('/api/income/:id', asyncHandler(async (req, res) => {
     res.json({ message: "deleted", changes });
 }));
 
-// --- BUNNY RUN API ---
-
-// Registrations
-app.get('/api/bunny-run/registrations', asyncHandler(async (req, res) => {
-    const { rows } = await db.query("SELECT * FROM bunny_run_registrations ORDER BY created_at DESC");
-    res.json(rows);
-}));
-
-app.post('/api/bunny-run/registrations', asyncHandler(async (req, res) => {
-    const { name, email, phone, event_type, age, postcode, consent_fitness, consent_photos } = req.body;
-    const sql = "INSERT INTO bunny_run_registrations (name, email, phone, event_type, age, postcode, consent_fitness, consent_photos) VALUES (?,?,?,?,?,?,?,?)";
-    const params = [name, email, phone || null, event_type, age || null, postcode || null, consent_fitness ? 1 : 0, consent_photos ? 1 : 0];
-    const { lastID } = await db.query(sql, params);
-    res.json({ message: "success", id: lastID });
-}));
-
-app.delete('/api/bunny-run/registrations/:id', asyncHandler(async (req, res) => {
-    const { changes } = await db.query("DELETE FROM bunny_run_registrations WHERE id = ?", [req.params.id]);
-    res.json({ message: "deleted", changes });
-}));
+// --- EVENT BOOKINGS & INVOICES API ---
 
 // Santa Bookings
 app.get('/api/bunny-run/santa-bookings', asyncHandler(async (req, res) => {
@@ -319,17 +300,12 @@ app.delete('/api/bunny-run/invoices/:id', asyncHandler(async (req, res) => {
     res.json({ message: "deleted", changes });
 }));
 
-// Export endpoint for Bunny Run data
+// Export endpoint for event bookings & invoices data
 app.get('/api/bunny-run/export', asyncHandler(async (req, res) => {
-    const { type } = req.query; // 'registrations', 'santa', 'breakfast', 'invoices', or 'all'
+    const { type } = req.query; // 'santa', 'breakfast', 'invoices', or 'all'
 
     // For now, return JSON. You can add Excel export later with a library like 'exceljs'
     const data = {};
-
-    if (!type || type === 'all' || type === 'registrations') {
-        const { rows: registrations } = await db.query("SELECT * FROM bunny_run_registrations ORDER BY created_at DESC");
-        data.registrations = registrations;
-    }
 
     if (!type || type === 'all' || type === 'santa') {
         const { rows: santa } = await db.query("SELECT * FROM bunny_run_santa_bookings ORDER BY created_at DESC");

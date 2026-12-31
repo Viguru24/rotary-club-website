@@ -11,7 +11,6 @@ const DEFAULT_NAV_LINKS = [
         order: 3,
         enabled: true,
         children: [
-            { id: '7-1', name: 'Bunny Fun Run', path: '/events/bunny-run', enabled: true },
             { id: '7-2', name: 'Santa Tour', path: '/events/santa-tour', enabled: true },
             { id: '7-3', name: 'Knights Garden', path: '/events/knights-garden', enabled: true },
             { id: '7-4', name: 'Breakfast', path: '/events/breakfast', enabled: true },
